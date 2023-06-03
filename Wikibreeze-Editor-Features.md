@@ -1,6 +1,4 @@
-# Editor Features
-
-Most of these feature configure file is listed under `WikibreezeData/config/editorConfig.json`
+Most of these feature configurations is listed under `WikibreezeData/config/editorConfig.json`
 
 ## Table with note
 
