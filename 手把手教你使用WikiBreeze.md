@@ -1,7 +1,8 @@
+## 基础仓库配置
 按照如下步骤克隆仓库
 ```
 git clone https://gitlab.igem.org/2023/xxx.git
-cd zjut-china
+cd xxx(your team name)
 python3 -m venv venv
 . venv/bin/activate # on Linux, MacOS; or
 . venv\Scripts\activate # on Windows
@@ -18,6 +19,9 @@ Press CTRL+C to quit
 ```
 
 此时你可以通过链接`http://127.0.0.1:8080`访问wiki页面
+
+## Wikibreeze配置
+
 下载最新版Wikibreeze👉[release](https://github.com/950288/WikiBreeze/releases)并解压至你的项目目录
 
 ![image](https://github.com/950288/WikiBreeze/assets/92421445/99830d9b-50d3-40af-a18a-2fe1e87d6b0d)
@@ -46,6 +50,8 @@ Press CTRL+C to quit
 编辑完成后保存退出，编辑完成！此时回到`python app.py`运行的控制台(不是运行Wikibreeze的控制台)，使用CTRL+C中断并重启`python .\app.py`,即可查看更改的内容。
 
 ![image](https://github.com/950288/WikiBreeze/assets/92421445/bf2f1409-b6ca-4b7f-9cb7-79887773db63)
+
+样式请自行添加，可以参考 https://github.com/950288/WikiBreeze/blob/main/Template/template.css
 
 ### 注意：
 
