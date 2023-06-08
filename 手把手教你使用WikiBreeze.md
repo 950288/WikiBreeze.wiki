@@ -41,3 +41,6 @@ Press CTRL+C to quit
 
 点击相应按钮进入编辑界面
 
+![image](https://github.com/950288/WikiBreeze/assets/92421445/4a99a612-6f61-49c3-9ae7-5e7f5aeb4187)
+
+编辑完成后保存退出，编辑完成！
