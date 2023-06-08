@@ -43,4 +43,6 @@ Press CTRL+C to quit
 
 ![image](https://github.com/950288/WikiBreeze/assets/92421445/4a99a612-6f61-49c3-9ae7-5e7f5aeb4187)
 
-编辑完成后保存退出，编辑完成！
+编辑完成后保存退出，编辑完成！此时回到`python app.py`运行的控制台(不是运行Wikibreeze的控制台)，使用CTRL+C中断并重启`python .\app.py`,即可查看更改的内容。
+
+![1686224564800](https://github.com/950288/WikiBreeze/assets/92421445/d12234bc-595d-4893-948a-3be62b122875)
