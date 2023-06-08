@@ -55,6 +55,7 @@ Press CTRL+C to quit
 
 ### 注意：
 
-1. 每一次更改页面中插入的标签后需要重启Wikibreeze以更新编辑器(CTRL+C中断并重新执行`.\WikiBreeze.exe`)。
+1. 每一次更改页面中插入的标签(<!-- WikiBreeze xxxx start-->)后需要重启Wikibreeze以更新编辑器(CTRL+C中断并重新执行`.\WikiBreeze.exe`)。
 2. 请将`Wikibreeze/`加入.gitignore避免不必要的仓库占用
 ![1686224748248](https://github.com/950288/WikiBreeze/assets/92421445/65a13ea6-7d07-49ef-8400-3b52b5c86105)
+3. 其余配置与页面内容信息储存于`WikibreezeData`文件夹下，请确保该文件夹中内容与gitlab仓库保持同步
