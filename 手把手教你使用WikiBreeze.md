@@ -21,3 +21,23 @@ Press CTRL+C to quit
 下载最新版Wikibreeze👉[release](https://github.com/950288/WikiBreeze/releases)并解压至你的项目目录
 
 ![image](https://github.com/950288/WikiBreeze/assets/92421445/99830d9b-50d3-40af-a18a-2fe1e87d6b0d)
+
+打开任意你想要编辑的网页文件并如图插入标签(同一页面可插入多个不重名标签，如图'test1','test2')：
+
+![image](https://github.com/950288/WikiBreeze/assets/92421445/ff4eaace-60a1-4a59-8dd3-da27abc7d44f)
+
+进入Wikibreeze文件夹，并在控制台(cmd 或 powershell)运行 WikiBreeze 可执行文件
+
+![Picture1](https://github.com/950288/WikiBreeze/assets/92421445/a82d2e80-d0c3-4f47-b5f7-75c65adc97eb)
+
+团队成员可以在局域网内通过第二链接访问并编辑相应页面
+
+```
+   Server started on port 5001
+    Local:           http://127.0.0.1:5001/
+    Network:         http://192.168.Xx.xx:5001/
+```
+![image](https://github.com/950288/WikiBreeze/assets/92421445/25834f1e-7aed-47ec-b1ac-206ac5fa28eb)
+
+点击相应按钮进入编辑界面
+
