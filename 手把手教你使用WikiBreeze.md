@@ -1,5 +1,6 @@
 ## 基础仓库配置(此处可以参考官方教程：https://tools.igem.org/wiki/gitlab-guide#accessing-gitlab)
 按照如下步骤克隆仓库
+
 ```
 git clone https://gitlab.igem.org/2023/xxx.git
 cd xxx(your team name)
@@ -8,10 +9,9 @@ python3 -m venv venv
 . venv\Scripts\activate # on Windows
 pip install -r dependencies.txt
 ```
-并启动服务
-```
-> python app.py
-```
+
+并运行`python app.py` or `py app.py`启动服务
+
 ![image](https://github.com/950288/WikiBreeze/assets/92421445/704f51a3-fb41-412d-ac60-0c0cebe71f8f)
 
 此时你可以通过链接`http://127.0.0.1:8080`访问wiki页面
@@ -37,6 +37,7 @@ pip install -r dependencies.txt
     Local:           http://127.0.0.1:5001/
     Network:         http://192.168.Xx.xx:5001/
 ```
+
 ![image](https://github.com/950288/WikiBreeze/assets/92421445/25834f1e-7aed-47ec-b1ac-206ac5fa28eb)
 
 点击相应按钮进入编辑界面
@@ -48,6 +49,7 @@ pip install -r dependencies.txt
 ![1686226252765](https://github.com/950288/WikiBreeze/assets/92421445/86aaf5e9-abec-4095-a462-1eebdaa43c53)
 
 将`Wikibreeze/`加入.gitignore避免不必要的仓库占用
+
 ![1686224748248](https://github.com/950288/WikiBreeze/assets/92421445/65a13ea6-7d07-49ef-8400-3b52b5c86105)
 
 ## gitlab仓库同步
@@ -58,6 +60,7 @@ git add .
 git commit -m "Edited xxx page"
 git push
 ```
+
 ![image](https://github.com/950288/WikiBreeze/assets/92421445/8be4a3c2-8c49-41d5-928c-e12995dd5039)
 待同步成功后，稍等片刻即查看云端页面所更改内容
 
