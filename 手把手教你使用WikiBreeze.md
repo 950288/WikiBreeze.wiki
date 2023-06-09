@@ -47,15 +47,23 @@ Press CTRL+C to quit
 
 ![image](https://github.com/950288/WikiBreeze/assets/92421445/4a99a612-6f61-49c3-9ae7-5e7f5aeb4187)
 
-编辑完成后保存退出。此时回到`python app.py`运行的控制台(不是运行Wikibreeze的控制台)，使用CTRL+C中断并重启`python .\app.py`，刷新页面即可查看更改的内容。
+编辑完成后保存退出。此时回到`python app.py`运行的控制台(不是运行Wikibreeze的控制台)，使用CTRL+C中断并重启`python .\app.py`，刷新页面即可查看更改的内容。(样式请自行添加，可以参考 https://github.com/950288/WikiBreeze/blob/main/Template/template.css)
 
 ![1686226252765](https://github.com/950288/WikiBreeze/assets/92421445/86aaf5e9-abec-4095-a462-1eebdaa43c53)
 
-样式请自行添加，可以参考 https://github.com/950288/WikiBreeze/blob/main/Template/template.css
+将`Wikibreeze/`加入.gitignore避免不必要的仓库占用
+![1686224748248](https://github.com/950288/WikiBreeze/assets/92421445/65a13ea6-7d07-49ef-8400-3b52b5c86105)
+
+项目目录运行以下代码将更改同步到gitlab
+```
+git add .
+git commit -m "Edited xxx page"
+git push
+```
+待同步成功后，稍等片刻即可看到页面所更改内容
+
 
 ### 注意：
 
 1. 每一次更改页面中插入的标签(<!-- WikiBreeze xxxx start-->)后需要重启Wikibreeze以更新编辑器(CTRL+C中断并重新执行`.\WikiBreeze.exe`)。
-2. 请将`Wikibreeze/`加入.gitignore避免不必要的仓库占用
-![1686224748248](https://github.com/950288/WikiBreeze/assets/92421445/65a13ea6-7d07-49ef-8400-3b52b5c86105)
-3. 其余配置与页面内容信息储存于`WikibreezeData`文件夹下，请确保该文件夹中内容与gitlab仓库保持同步
+2. 其余配置与页面内容信息储存于`WikibreezeData`文件夹下，请确保该文件夹中内容与gitlab仓库保持同步
