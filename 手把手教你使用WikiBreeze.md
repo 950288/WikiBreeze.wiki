@@ -22,7 +22,7 @@ pip install -r dependencies.txt
 
 ![image](https://github.com/950288/WikiBreeze/assets/92421445/99830d9b-50d3-40af-a18a-2fe1e87d6b0d)
 
-打开任意你想要编辑的网页文件并如图插入标签(同一页面可插入多个不重名标签，如图'test1','test2')：
+打开任意你想要编辑的网页文件并如图插入标签(同一页面可插入多个不重名标签，如'test1','test2')：
 
 ![image](https://github.com/950288/WikiBreeze/assets/92421445/ff4eaace-60a1-4a59-8dd3-da27abc7d44f)
 
@@ -43,7 +43,7 @@ pip install -r dependencies.txt
 
 ![image](https://github.com/950288/WikiBreeze/assets/92421445/4a99a612-6f61-49c3-9ae7-5e7f5aeb4187)
 
-编辑完成后保存退出。此时回到`python app.py`运行的控制台(不是运行Wikibreeze的控制台)，使用CTRL+C中断并重启`python .\app.py`，刷新页面即可查看更改的内容。(样式请自行添加，可以参考 https://github.com/950288/WikiBreeze/blob/main/Template/template.css)
+编辑完成后保存退出。此时回到`python app.py`运行的控制台(不是运行Wikibreeze的控制台)，使用CTRL+C中断并重启`python .\app.py`，刷新页面即可查看更改的内容。(样式请自行添加，可以参考 [template.css](https://github.com/950288/WikiBreeze/blob/main/Template/template.css)).
 
 ![1686226252765](https://github.com/950288/WikiBreeze/assets/92421445/86aaf5e9-abec-4095-a462-1eebdaa43c53)
 
