@@ -30,7 +30,7 @@ pip install -r dependencies.txt
 
 ![Picture1](https://github.com/950288/WikiBreeze/assets/92421445/a82d2e80-d0c3-4f47-b5f7-75c65adc97eb)
 
-团队成员可以在局域网内通过第二链接访问并编辑相应页面
+团队成员可以在局域网(同一校园网或热点)内通过第二链接访问并编辑相应页面
 
 ```
    Server started on port 5001
@@ -65,4 +65,5 @@ git push
 ### 注意：
 
 1. 每一次更改页面中插入的标签(<!-- WikiBreeze xxxx start-->)后需要重启Wikibreeze以更新编辑器(CTRL+C中断并重新执行`.\WikiBreeze.exe`)。
-2. 其余配置与页面内容信息储存于`WikibreezeData`文件夹下，请确保该文件夹中内容与gitlab仓库保持同步
+2. 其余配置与页面内容信息储存于`WikibreezeData`文件夹下，请确保该文件夹中内容与gitlab仓库保持同步。
+3. 若网络条件更改请重启Wikibreeze，并通过新的链接进行局域网编辑。
