@@ -16,7 +16,7 @@ pip install -r dependencies.txt
 
 此时你可以通过链接`http://127.0.0.1:8080`访问wiki页面
 
-## Wikibreeze配置
+## Wikibreeze配置与使用
 
 下载最新版Wikibreeze(👉[release](https://github.com/950288/WikiBreeze/releases))并解压至你的项目目录
 
@@ -49,6 +49,8 @@ pip install -r dependencies.txt
 
 将`Wikibreeze/`加入.gitignore避免不必要的仓库占用
 ![1686224748248](https://github.com/950288/WikiBreeze/assets/92421445/65a13ea6-7d07-49ef-8400-3b52b5c86105)
+
+## gitlab仓库同步
 
 项目目录运行以下代码将更改同步到gitlab
 ```
