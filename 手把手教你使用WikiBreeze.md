@@ -18,7 +18,7 @@ pip install -r dependencies.txt
 
 ## Wikibreeze配置
 
-下载最新版Wikibreeze👉[release](https://github.com/950288/WikiBreeze/releases)并解压至你的项目目录
+下载最新版Wikibreeze(👉[release])(https://github.com/950288/WikiBreeze/releases)并解压至你的项目目录
 
 ![image](https://github.com/950288/WikiBreeze/assets/92421445/99830d9b-50d3-40af-a18a-2fe1e87d6b0d)
 
