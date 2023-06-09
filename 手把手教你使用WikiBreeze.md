@@ -73,4 +73,4 @@ git push
 
 1. 每一次更改页面中插入的标签(`<!-- WikiBreeze xxxx start-->`)后需要重启Wikibreeze以更新编辑器(CTRL+C中断并重新执行`.\WikiBreeze.exe`)。
 2. 其余配置与页面内容信息储存于`WikibreezeData`文件夹下，请确保该文件夹中内容与gitlab仓库保持同步。
-3. 若网络条件更改请重启Wikibreeze，并通过新的链接进行局域网编辑。
+3. 若网络条件变更请重启Wikibreeze，并通过新的链接进行局域网编辑。
