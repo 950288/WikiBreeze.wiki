@@ -60,7 +60,8 @@ git add .
 git commit -m "Edited xxx page"
 git push
 ```
-待同步成功后，稍等片刻即可看到页面所更改内容
+![image](https://github.com/950288/WikiBreeze/assets/92421445/8be4a3c2-8c49-41d5-928c-e12995dd5039)
+待同步成功后，稍等片刻即查看云端页面所更改内容
 
 
 ### 注意：
