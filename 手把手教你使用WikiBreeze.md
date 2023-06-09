@@ -62,7 +62,7 @@ git push
 待同步成功后，稍等片刻即查看云端页面所更改内容
 
 
-### 注意：
+## 注意
 
 1. 每一次更改页面中插入的标签(<!-- WikiBreeze xxxx start-->)后需要重启Wikibreeze以更新编辑器(CTRL+C中断并重新执行`.\WikiBreeze.exe`)。
 2. 其余配置与页面内容信息储存于`WikibreezeData`文件夹下，请确保该文件夹中内容与gitlab仓库保持同步。
