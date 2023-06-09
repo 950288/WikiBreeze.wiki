@@ -11,12 +11,8 @@ pip install -r dependencies.txt
 并启动服务
 ```
 > python app.py
- * Serving Flask app 'app'
- * Debug mode: off
-WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
- * Running on http://127.0.0.1:8080
-Press CTRL+C to quit
 ```
+![image](https://github.com/950288/WikiBreeze/assets/92421445/704f51a3-fb41-412d-ac60-0c0cebe71f8f)
 
 此时你可以通过链接`http://127.0.0.1:8080`访问wiki页面
 
