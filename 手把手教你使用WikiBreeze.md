@@ -22,7 +22,7 @@ pip install -r dependencies.txt
 
 ![image](https://github.com/950288/WikiBreeze/assets/92421445/99830d9b-50d3-40af-a18a-2fe1e87d6b0d)
 
-打开任意你想要编辑的网页文件并如图插入标签(同一页面可插入多个不重名标签，如'test1','test2')：
+打开任意你想要编辑的网页文件并如图插入标签`<!-- WikiBreeze content start-->`(同一页面可插入多个不重名标签，如'test1','test2')：
 
 ![image](https://github.com/950288/WikiBreeze/assets/92421445/ff4eaace-60a1-4a59-8dd3-da27abc7d44f)
 
