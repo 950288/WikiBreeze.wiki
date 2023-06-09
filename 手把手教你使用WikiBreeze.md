@@ -1,4 +1,4 @@
-## 基础仓库配置
+## 基础仓库配置(此处可以参考官方教程：https://tools.igem.org/wiki/gitlab-guide#accessing-gitlab)
 按照如下步骤克隆仓库
 ```
 git clone https://gitlab.igem.org/2023/xxx.git
