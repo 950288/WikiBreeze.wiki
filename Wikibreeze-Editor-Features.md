@@ -30,7 +30,7 @@ you can enable this feature by modifying these two cofigure on `WikibreezeData/c
 
 This feature allows you to customize the tag names of HTML elements. For example, you can rename the <s> tag to <strong>.
 
-You can configure custom tag names by modifying the "tag" properties in WikibreezeData/config/editorConfig.json. For example:
+You can configure custom tag names by modifying the "tag" properties in `WikibreezeData/config/editorConfig.json`. For example:
 ```
 "bold ": {
     "HTMLAttributes": {},  
@@ -41,29 +41,24 @@ This allows flexible customization of HTML markup.
 
 The following option names can be modified
 ```
-doc   
 paragraph
-text
 heading
 bold
 italic
 link
-listItem 
 bulletList
+listItem 
 code      
 image  
 table  
 underline
 codeBlock
-note
 subscript  
 superscript
-imagePro
+imagePro      //image with a note
+imageX        //image inside imagePro
 hardBreak 
-textAlign
-imageX
-tablePro
+tablePro      //table with a note
 strike    
-history
 ```
 
