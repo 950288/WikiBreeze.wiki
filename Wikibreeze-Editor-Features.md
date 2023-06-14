@@ -56,9 +56,8 @@ codeBlock
 subscript  
 superscript
 imagePro      //image with a note
-imageX        //image inside imagePro
-hardBreak 
 tablePro      //table with a note
+hardBreak 
 strike    
 ```
 
