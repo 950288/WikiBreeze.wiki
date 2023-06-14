@@ -41,29 +41,29 @@ This allows flexible customization of HTML markup.
 
 The following option names can be modified
 ```
-doc 
+doc   
 paragraph
-note
 text
-bold 
+heading
+bold
 italic
-subscript
-superscript
-code    
-codeBlock
-underline
-heading  
-bulletList
-listItem
-image   
-imagePro
 link
-hardBreak
+listItem 
+bulletList
+code      
+image  
+table  
+underline
+codeBlock
+note
+subscript  
+superscript
+imagePro
+hardBreak 
 textAlign
-table
+imageX
 tablePro
-strike
+strike    
 history
-gapCursor
 ```
 
