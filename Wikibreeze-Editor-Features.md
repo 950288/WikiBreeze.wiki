@@ -28,7 +28,7 @@ you can enable this feature by modifying these two cofigure on `WikibreezeData/c
 
 ## Customize the HTML
 
-This feature allows you to customize the tag names of HTML elements. For example, you can rename the <s> tag to <strong>.
+This feature allows you to customize the tag names of HTML elements. For example, you can rename the `<s>` tag to `<strong>`.
 
 You can configure custom tag names by modifying the "tag" properties in `WikibreezeData/config/editorConfig.json`. For example:
 ```
