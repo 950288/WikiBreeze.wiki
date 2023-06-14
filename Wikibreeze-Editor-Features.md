@@ -28,15 +28,17 @@ you can enable this feature by modifying these two cofigure on `WikibreezeData/c
 
 ## Customize the HTML
 
-This feature allows you to customize the tag names of HTML elements. For example, you can rename the <p> tag to <block>.
+This feature allows you to customize the tag names of HTML elements. For example, you can rename the <s> tag to <strong>.
+
 You can configure custom tag names by modifying the "tag" properties in WikibreezeData/config/editorConfig.json. For example:
 ```
-"paragraph": {
+"bold ": {
     "HTMLAttributes": {},  
-    "tag": "block"
+    "tag": "s"
 }
 ```
-So by updating "tag" to "block", you'll be using <block> instead of <div>. This allows flexible customization of HTML markup.
+This allows flexible customization of HTML markup.
+
 The following option names can be modified
 ```
 doc 
