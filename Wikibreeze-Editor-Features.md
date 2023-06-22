@@ -34,7 +34,7 @@ You can configure custom tag names by modifying the "tag" properties in `Wikibre
 ```
 "bold ": {
     "HTMLAttributes": {},  
-    "tag": "s"
+    "tag": "strong"
 }
 ```
 This allows flexible customization of HTML markup.
