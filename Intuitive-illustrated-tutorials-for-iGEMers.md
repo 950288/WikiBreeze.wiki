@@ -21,7 +21,6 @@ Team members can access and edit the corresponding pages via the second link on 
 Server started on port 5001
     Local:           http://127.0.0.1:5001/
     Network:         http://192.168.xx.xx:5001/
-
 ```
 ![image](https://github.com/950288/WikiBreeze/assets/92421445/25834f1e-7aed-47ec-b1ac-206ac5fa28eb)  
 
