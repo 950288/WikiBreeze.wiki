@@ -1,4 +1,4 @@
-You need to have a general understanding of how the default repository worked befor use this tool and read this tutorials  
+You need to have a general understanding of how the default iGEM wiki repository worked befor use this tool and read this tutorials  
 
 ## Wikibreeze configuration and usage    
 
