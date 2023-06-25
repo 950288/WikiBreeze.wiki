@@ -28,6 +28,7 @@ Click the corresponding button to enter the editor
 ![image](https://github.com/950288/WikiBreeze/assets/92421445/4a99a612-6f61-49c3-9ae7-5e7f5aeb4187)  
 
 After editing, save and exit. rerun `app.py` and refresh the browser page to view the changed content. (Please add styles yourself, you can refer to [template.css](https://github.com/950288/WikiBreeze/blob/main/Template/template.css)>).    
+![1686226252765](https://github.com/950288/WikiBreeze/assets/92421445/86aaf5e9-abec-4095-a462-1eebdaa43c53)
 
 Add `Wikibreeze/` to .gitignore to avoid unnecessary repository occupation.
 
