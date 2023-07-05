@@ -61,3 +61,12 @@ hardBreak
 strike    
 ```
 
+## upload image to iGEM server (since v1.1.0)
+now all user can upload pictures in the editor. To enable this feature, you should update `WikibreezeData/config/editorConfig.json` with following:
+```
+{
+    .....,
+    "uploadImage": "true"
+}
+```
+then start the WikiBreeze. For the first time you need to input your iGEM username and password. 
