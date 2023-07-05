@@ -1,5 +1,8 @@
 Most of these feature configurations are listed under `WikibreezeData/config/editorConfig.json`
 
+## Preview
+
+
 ## Table with note
 
 This feature enable users to insert a table with note.
