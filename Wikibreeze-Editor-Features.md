@@ -65,7 +65,7 @@ strike
 ```
 
 ## upload image to iGEM server (since v1.1.0)
-now all user can upload pictures in the editor. To enable this feature, you should update `WikibreezeData/config/editorConfig.json` with following:
+now all user can upload pictures in the editor. To enable this feature, you should update `WikibreezeData/config/config.json` with following:
 ```
 {
     .....,
