@@ -30,7 +30,7 @@ pip install -r dependencies.txt
 
 ![image](https://github.com/950288/WikiBreeze/assets/92421445/ff4eaace-60a1-4a59-8dd3-da27abc7d44f)
 
-进入Wikibreeze文件夹，并在控制台(cmd 或 powershell)运行 WikiBreeze 可执行文件
+进入Wikibreeze文件夹，并在控制台(cmd 或 powershell)运行 WikiBreeze 可执行文件，随后输入你的iGEM账号密码(用于上传图片到iGEM服务器)
 
 ![Picture1](https://github.com/950288/WikiBreeze/assets/92421445/a82d2e80-d0c3-4f47-b5f7-75c65adc97eb)
 
