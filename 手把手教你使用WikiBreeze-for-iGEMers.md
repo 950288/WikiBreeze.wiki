@@ -1,6 +1,6 @@
 ![WikiBreeze交流群](https://img.shields.io/static/v1?label=WikiBreeze交流群&message=782668167&color=blue)
 
-## 基础仓库配置
+## 基础仓库配置(如果你已经完全了解官方提供的wiki模板且能正常在本地运行wiki，请忽略该部分)
 
 (此处可以参考官方教程：https://tools.igem.org/wiki/gitlab-guide#accessing-gitlab)
 按照如下步骤克隆仓库
@@ -20,7 +20,7 @@ pip install -r dependencies.txt
 
 此时你可以通过链接`http://127.0.0.1:8080`访问wiki页面
 
-## Wikibreeze配置与使用
+## Wikibreeze配置与使用(以iGEM官方使用的flask为例)
 
 下载最新版Wikibreeze(👉[release](https://github.com/950288/WikiBreeze/releases))并解压至你的项目目录
 
@@ -30,14 +30,14 @@ pip install -r dependencies.txt
 
 ![image](https://github.com/950288/WikiBreeze/assets/92421445/ff4eaace-60a1-4a59-8dd3-da27abc7d44f)
 
-进入Wikibreeze文件夹，并在控制台(cmd 或 powershell)运行 WikiBreeze 可执行文件，随后输入你的iGEM账号密码(用于上传图片到iGEM服务器)
+进入Wikibreeze文件夹，并在控制台(cmd 或 powershell)运行 WikiBreeze 可执行文件(上传图片功能默认不开启，如需开启请将WikibreezeData/config/config.json文件中 'uploadImage' 值设置为 true)
 
 ![Picture1](https://github.com/950288/WikiBreeze/assets/92421445/a82d2e80-d0c3-4f47-b5f7-75c65adc97eb)
 
 团队成员可以在局域网(同一校园网或热点)内通过第二链接访问并编辑相应页面
 
 ```
-   Server started on port 5001
+Server started on port 5001
     Local:           http://127.0.0.1:5001/
     Network:         http://192.168.Xx.xx:5001/
 ```
@@ -52,7 +52,7 @@ pip install -r dependencies.txt
 
 ![1686226252765](https://github.com/950288/WikiBreeze/assets/92421445/86aaf5e9-abec-4095-a462-1eebdaa43c53)
 
-将`Wikibreeze/`加入.gitignore避免不必要的仓库占用
+将`Wikibreeze/`加入.gitignore避免不必要的仓库占用(注意:`WikibreezeData/`文件夹用于储存配置文件与页面内容，请确保该文件夹中的所有文件随仓库一同同步)
 
 ![1686224748248](https://github.com/950288/WikiBreeze/assets/92421445/65a13ea6-7d07-49ef-8400-3b52b5c86105)
 
